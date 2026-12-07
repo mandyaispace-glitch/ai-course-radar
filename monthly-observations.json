@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-07",
   "cadence": "monthly",
   "timezone": "Asia/Taipei",
   "sourceRepository": "mandyaispace-glitch/ai-course-radar",
-  "sourceSnapshotSha": "3fdd69b45b0c70131bf802abd1c0a4ff9f6af707",
+  "sourceSnapshotSha": "e2d2986f43f6f3edeb52751329da5a54e4916700",
   "notes": "歷史月彙整來自既有研究紀錄；數量為收錄與研究活動，不是市場規模或招生人數。保留來源自報累積數，未逐案重新查核。",
   "observations": [
     {
@@ -323,6 +323,147 @@
         "多數公開頁未提供報名人數、額滿數、企業採購額或完課數。",
         "課程供給、搜尋能見度、研究收錄數與付費需求屬不同指標。",
         "確定開班只證明班次成立，不代表熱門或高獲利。"
+      ]
+    },
+    {
+      "id": "closed-2026-11-v1",
+      "month": "2026-11",
+      "revision": 1,
+      "recordedAt": "2026-12-07",
+      "coverage": "closed_month",
+      "asOf": "2026-11-30",
+      "summary": "11月公開供給延續主管AI決策、Agent工作流與GEO，並出現一人創業AI協作；除一頁顯示2位已報名外，學員數、確定開班與付費需求仍證據不足。",
+      "topics": [
+        "主管AI決策／工作流治理",
+        "RPA＋AI Agent",
+        "經理人AI PM",
+        "GEO／AI搜尋",
+        "一人創業／AI協作"
+      ],
+      "researchRuns": 1,
+      "newTaiwan": 6,
+      "newGlobal": 0,
+      "newCases": 6,
+      "totalCases": 120,
+      "metricsBasis": "source_registry_deduplicated_research_records_through_2026-12-07_not_market_demand",
+      "demandObservations": [
+        {
+          "domain": 1,
+          "state": "insufficient",
+          "signal": "CPC 36小時管理效能班把AI SOP、KPI、流程再造與專案發表整合為公開課。",
+          "basis": "確認供給與價格；未公布招生、開班及成果量測。",
+          "sources": [
+            "https://store.cpc.org.tw/train/contents/TD7480"
+          ]
+        },
+        {
+          "domain": 2,
+          "state": "continuing",
+          "signal": "CPC以12小時公開班連結RPA、生成式AI與AI代理人，對象含主管到企業負責人。",
+          "basis": "與10月企業營運／Agent供給方向相近；頁面僅報名結束，未證明實際開課或企業採購。",
+          "sources": [
+            "https://store.cpc.org.tw/train/contents/TC9087"
+          ]
+        },
+        {
+          "domain": 3,
+          "state": "continuing",
+          "signal": "臺大領導力、CPC管理效能與台灣AI學校經理人AI PM延續主管課供給。",
+          "basis": "有日期與價格，但沒有11月同口徑學員數、額滿或確定開班證據。",
+          "sources": [
+            "https://www.ntuspecs.ntu.edu.tw/specs/tc/classStudyListContent.aspx?Chk=3afbcf16-5579-4f4b-a05e-764dc0772767&cchk=&cid=22&id=2067",
+            "https://aiacademy.tw/category/opening/"
+          ]
+        },
+        {
+          "domain": 4,
+          "state": "continuing",
+          "signal": "RPA與AI代理人被包成主管及儲備幹部可參加的公開班。",
+          "basis": "供給訊號可驗；缺實際採用、付費與成效數據。",
+          "sources": [
+            "https://store.cpc.org.tw/train/contents/TC9087"
+          ]
+        },
+        {
+          "domain": 5,
+          "state": "continuing",
+          "signal": "台灣AI學校列出11/7經理人AI PM台北第3期。",
+          "basis": "第1、2期提前額滿不能外推第3期；第3期未公開招生數。",
+          "sources": [
+            "https://aiacademy.tw/category/opening/"
+          ]
+        },
+        {
+          "domain": 6,
+          "state": "insufficient",
+          "signal": "管理效能班與GEO班延續行銷、銷售預測及AI可見性題材。",
+          "basis": "無招生轉換、企業採購或實作成果。",
+          "sources": [
+            "https://store.cpc.org.tw/train/contents/TD7480",
+            "https://store.cpc.org.tw/Train/Contents/TD6313"
+          ]
+        },
+        {
+          "domain": 7,
+          "state": "continuing",
+          "signal": "CPC 11/23推出6小時GEO生成式搜尋優化班，定價4,000元。",
+          "basis": "只確認課程供給與價格；報名結束不等於確定開班。",
+          "sources": [
+            "https://store.cpc.org.tw/Train/Contents/TD6313"
+          ]
+        },
+        {
+          "domain": 8,
+          "state": "emerging",
+          "signal": "華梵一人創業×AI協作班公開顯示2位已報名。",
+          "basis": "這是可驗證的弱需求數字，但不等於確定開班、熱銷或市場成長。",
+          "sources": [
+            "https://spshfu.tw/courses-page/marketing-course-20260909001/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-12-07",
+          "url": "https://github.com/mandyaispace-glitch/ai-course-radar/blob/main/reports/2026-11_monthly-radar.md",
+          "label": "2026-11 closed_month 月度報告"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://store.cpc.org.tw/train/contents/TD7480",
+          "label": "CPC導入AI管理效能實務班"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://store.cpc.org.tw/train/contents/TC9087",
+          "label": "CPC RPA與AI代理人班"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://aiacademy.tw/category/opening/",
+          "label": "台灣人工智慧學校最新開課"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://www.ntuspecs.ntu.edu.tw/specs/tc/classStudyListContent.aspx?Chk=3afbcf16-5579-4f4b-a05e-764dc0772767&cchk=&cid=22&id=2067",
+          "label": "臺大AI時代的關鍵領導力"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://store.cpc.org.tw/Train/Contents/TD6313",
+          "label": "CPC GEO生成式搜尋優化實戰班"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://spshfu.tw/courses-page/marketing-course-20260909001/",
+          "label": "華梵一人創業x AI協作班"
+        }
+      ],
+      "limits": [
+        "多數公開頁未提供學員數、額滿、確定開班、企業採購或完課成果。",
+        "報名結束只代表入口關閉，不等於確定開班。",
+        "10月與11月取樣與查核日不同，收錄筆數不能直接解讀為市場成長或轉弱。",
+        "沒有足夠同口徑搜尋需求或招生轉換資料。"
       ]
     }
   ]
